@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-MOGL770504MBCNLS07
+MOGL770504MBCNLS07
